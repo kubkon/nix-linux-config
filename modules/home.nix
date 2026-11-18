@@ -149,11 +149,11 @@ in
         playerctl = spawn "${pkgs.playerctl}/bin/playerctl";
       in
       {
-        "${mod}+D".action = spawn "fuzzel";
-        "${mod}+Return".action = spawn "ghostty";
+        "${mod}+D".action.spawn = "fuzzel";
+        "${mod}+Return".action.spawn = "ghostty";
         "${mod}+Q".action = close-window;
         "${mod}+Shift+E".action = quit;
-        "${mod}+Shift+L".action = spawn "swaylock";
+        "${mod}+Shift+L".action.spawn = "swaylock";
         "${mod}+Shift+Slash".action = show-hotkey-overlay;
 
         XF86AudioRaiseVolume.action = set-volume "5%+";
@@ -225,12 +225,12 @@ in
         # // * adjust width as a percentage of screen width: "-10%" or "+10%"
         # // Pixel sizes use logical, or scaled, pixels. I.e. on an output with scale 2.0,
         # // set-column-width "100" will make the column occupy 200 physical screen pixels.
-        "${mod}+Minus".action = set-column-width "-10%";
-        "${mod}+Equal".action = set-column-width "+10%";
+        "${mod}+Minus".action.set-column-width = "-10%";
+        "${mod}+Equal".action.set-column-width = "+10%";
 
         # // Finer height adjustments when in column with other windows.
-        "${mod}+Shift+Minus".action = set-window-height "-10%";
-        "${mod}+Shift+Equal".action = set-window-height "+10%";
+        "${mod}+Shift+Minus".action.set-window-height = "-10%";
+        "${mod}+Shift+Equal".action.set-window-height = "+10%";
 
         # // You can refer to workspaces by index. However, keep in mind that
         # // niri is a dynamic workspace system, so these commands are kind of
@@ -240,15 +240,15 @@ in
         # //
         # // For example, with 2 workspaces + 1 empty, indices 3, 4, 5 and so on
         # // will all refer to the 3rd workspace.
-        "${mod}+1".action = focus-workspace 1;
-        "${mod}+2".action = focus-workspace 2;
-        "${mod}+3".action = focus-workspace 3;
-        "${mod}+4".action = focus-workspace 4;
-        "${mod}+5".action = focus-workspace 5;
-        "${mod}+6".action = focus-workspace 6;
-        "${mod}+7".action = focus-workspace 7;
-        "${mod}+8".action = focus-workspace 8;
-        "${mod}+9".action = focus-workspace 9;
+        "${mod}+1".action.focus-workspace = 1;
+        "${mod}+2".action.focus-workspace = 2;
+        "${mod}+3".action.focus-workspace = 3;
+        "${mod}+4".action.focus-workspace = 4;
+        "${mod}+5".action.focus-workspace = 5;
+        "${mod}+6".action.focus-workspace = 6;
+        "${mod}+7".action.focus-workspace = 7;
+        "${mod}+8".action.focus-workspace = 8;
+        "${mod}+9".action.focus-workspace = 9;
 
         # The wonky format used here is to work-around https://github.com/sodiboo/niri-flake/issues/944
         "${mod}+Shift+1".action.move-column-to-workspace = [ 1 ];
@@ -477,6 +477,7 @@ in
       };
     };
   };
+  programs.chromium.enable = true;
   programs.fuzzel.enable = true;
   programs.swaylock.enable = true;
 
