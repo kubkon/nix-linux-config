@@ -207,6 +207,7 @@ in
     enable = true;
     drivers = [ pkgs.hplip ];
   };
+  hardware.sane.enable = true;
 
   # Enable sound with pipewire.
   services.pulseaudio.enable = false;
@@ -299,6 +300,8 @@ in
       "libvirtd"
       "video"
       "docker"
+      "scanner"
+      "lp"
     ];
     packages = with pkgs; [
     ];
@@ -349,6 +352,7 @@ in
     claude-code
     amp-cli
     ampDesktop
+    simple-scan
   ];
   environment.variables = {
     EDITOR = "hx";

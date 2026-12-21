@@ -110,11 +110,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797011691,
-        "narHash": "sha256-zrbrmDB3it8uQqUUAAH+y4XVFbdyze0Je1t1+2UbFEI=",
+        "lastModified": 1797446960,
+        "narHash": "sha256-ehWvNiQ44R+CbzlmBSAJHYqdNKQYK2ACebPz0mieI7M=",
         "owner": "zed-industries",
         "repo": "delta-nix",
-        "rev": "f39962f81e6a5fb958f64d247d0f000cfe5ba482",
+        "rev": "3d22abbef93c7dd817f63eebaa26e52bcb172966",
         "type": "github"
       },
       "original": {
@@ -130,11 +130,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797210542,
-        "narHash": "sha256-bO8CIPpGktItmHRn6R8n2iOM9rWzl4Q2Zzq2T45+2Bg=",
+        "lastModified": 1797824247,
+        "narHash": "sha256-H+SToOvg9JoSJdddiKAwK+Qn5VDEVlX1oXZr73xbRSM=",
         "ref": "refs/heads/main",
-        "rev": "7bc5af9fadbf606c7197d5e33b285b2904e4c200",
-        "revCount": 1469,
+        "rev": "ea7c1e0f4052cdcd68d6d099d5e9794b4b440b21",
+        "revCount": 1520,
         "type": "git",
         "url": "ssh://git@github.com/zed-industries/delta-nix-linux"
       },
@@ -790,11 +790,11 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1797190949,
-        "narHash": "sha256-RPEo4GKOim9AfSBX1lXNhK++fGPJBEchE006phUEFc8=",
+        "lastModified": 1797789819,
+        "narHash": "sha256-XsI2TiBxADlRLIODJCWVX7mMGDFVC1UaZDvxvJZsd2Q=",
         "owner": "zed-industries",
         "repo": "zed",
-        "rev": "3c13985892fd12d6d262cc60500da974f4240baa",
+        "rev": "424843ec7fd80495be12ed3d7daaa4f4dbc4dacf",
         "type": "github"
       },
       "original": {
